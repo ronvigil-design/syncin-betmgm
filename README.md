@@ -1,0 +1,29 @@
+# Syncin with BetMGM
+
+A standalone, seven-page ADIO acquisition proposal and connected fan experience concept adapted for BetMGM.
+
+**Website:** https://syncin-betmgm-concept-rv.turner-globa-6193.chatgpt.site
+
+The website is hosted on Sites with owner-only access. This private GitHub repository stores its complete source and assets, matching the FanDuel project setup. Pushing to GitHub alone does not deploy changes to Sites.
+
+## Run locally
+
+No dependency installation or build is required:
+
+```sh
+python3 -m http.server 4173 --directory dist
+```
+
+Open http://localhost:4173.
+
+## Files
+
+- `dist/`: complete static website, scripts, styles, fonts, and BetMGM artwork.
+- `.openai/hosting.json`: identity and static hosting configuration for the existing Sites website.
+- `adaptation-sources.json`: original industry references retained from the source proposal.
+- `BUILD-NOTES.txt`: adaptation notes.
+- `verification/`: responsive checks, content verification, and homepage preview.
+
+All seven pages and financial assumptions are retained from the source proposal. FanDuel / Flutter company examples remain explicitly attributed as industry context. These assumptions are not a BetMGM forecast. This is an independent concept, not a launched BetMGM integration.
+
+The executive summary is available at `presentation.html` with a Print / Save as PDF control.

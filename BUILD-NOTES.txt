@@ -1,0 +1,3 @@
+SYNCIN WITH BETMGM — independent remix of Syncin with FanDuel.
+All seven pages, financial scenarios, figures, features, and source references retained. Proposed platform references changed to BetMGM. Historical company examples are explicitly labeled and remain attributed to FanDuel / Flutter.
+Black, charcoal, and metallic-gold visual system based on https://www.co.betmgm.com/en/sports . Branded images adapted with Imagegen. No runtime data or integrations are used: this is a static proposal.

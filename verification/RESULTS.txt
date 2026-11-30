@@ -1,0 +1,5 @@
+Verified 2026-11-30
+All 7 pages at 390px and 1280px: no horizontal overflow; all img assets decoded; local section anchors valid. All 24 referenced assets present.
+Carousel sport selection and motion pause controls verified in browser.
+All currency values, percentages, financial tables, section IDs, and evidence URLs match source proposal apart from brand-name substitution.
+JavaScript syntax checks passed.
