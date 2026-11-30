@@ -2,7 +2,7 @@
 
 A standalone, seven-page ADIO acquisition proposal and connected fan experience concept adapted for BetMGM.
 
-**Website:** https://ronvigil-design.github.io/syncin-betmgm/
+**Website:** https://syncin-betmgm.com
 
 This public repository contains the complete website source and assets. GitHub Pages publishes the `gh-pages` branch. The separate Sites deployment remains unchanged.
 
