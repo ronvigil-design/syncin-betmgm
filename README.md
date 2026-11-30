@@ -2,9 +2,15 @@
 
 A standalone, seven-page ADIO acquisition proposal and connected fan experience concept adapted for BetMGM.
 
-**Website:** https://syncin-betmgm-concept-rv.turner-globa-6193.chatgpt.site
+**Website:** https://ronvigil-design.github.io/syncin-betmgm/
 
-The website is hosted on Sites with owner-only access. This private GitHub repository stores its complete source and assets, matching the FanDuel project setup. Pushing to GitHub alone does not deploy changes to Sites.
+This public repository contains the complete website source and assets. GitHub Pages publishes the `gh-pages` branch. The separate Sites deployment remains unchanged.
+
+To publish changes after committing them on `main`:
+
+```sh
+git subtree push --prefix dist origin gh-pages
+```
 
 ## Run locally
 
