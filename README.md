@@ -30,6 +30,6 @@ Open http://localhost:4173.
 - `BUILD-NOTES.txt`: adaptation notes.
 - `verification/`: responsive checks, content verification, and homepage preview.
 
-All seven pages and financial assumptions are retained from the source proposal. FanDuel / Flutter company examples remain explicitly attributed as industry context. These assumptions are not a BetMGM forecast. This is an independent concept, not a launched BetMGM integration.
+All seven pages and financial assumptions are retained from the source proposal. Supporting copy describes proposed BetMGM experiences. These assumptions are not a BetMGM forecast. This is an independent concept, not a launched BetMGM integration.
 
 The executive summary is available at `presentation.html` with a Print / Save as PDF control.
